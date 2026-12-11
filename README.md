@@ -104,6 +104,6 @@ Desenvolvo interfaces web, scripts e APIs em Python, painéis de análise de dad
 ## Estatísticas do GitHub
 
 <p align="left">
-  <img height="170" src="https://github-readme-stats-salesp07.vercel.app/api?username=Rafel057&show_icons=true&theme=github_dark&locale=pt-br&count_private=true&disable_animations=true" alt="Estatísticas do GitHub" />
+  <img height="170" src="https://github-readme-streak-stats.herokuapp.com/?user=Rafel057&theme=github-dark-blue&background=0D1117&border=30363D&locale=pt_BR&disable_animations=true" alt="Contribuições e sequência no GitHub" />
   <img height="170" src="https://github-readme-stats-salesp07.vercel.app/api/top-langs/?username=Rafel057&layout=compact&theme=github_dark&locale=pt-br&disable_animations=true" alt="Linguagens mais usadas" />
 </p>
