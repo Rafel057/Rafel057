@@ -1,45 +1,35 @@
-# Olá 👋, eu sou o Rafael Cardoso
+# Rafael Pereira Cardoso
 
-🚀 **Técnico em Informática (ETPC) | Desenvolvimento Web, Python, Dados & Suporte de TI**  
-🇧🇷 Brasil
+**Técnico em Informática (ETPC)** · Volta Redonda, RJ
 
-Sou estudante de **Técnico em Informática** na **Escola Técnica Pandiá Calógeras (ETPC)** e apaixonado por tecnologia, resolução de problemas e construção de soluções práticas.  
-Atualmente estou em busca de uma oportunidade de **Estágio em TI** (Desenvolvimento, Suporte Técnico ou Dados/BI), combinando programação, análise de dados e ferramentas modernas de IA para entregar projetos limpos, funcionais e bem documentados.
-
----
-
-## 🌐 Onde me encontrar
+Estudante de Técnico em Informática na Escola Técnica Pandiá Calógeras. Focado em desenvolvimento web, scripts e APIs em Python, análise de dados (Excel, Power BI, Qlik) e suporte de TI. Atualmente em busca de uma oportunidade de estágio na área de tecnologia.
 
 <p align="left">
   <a href="https://www.linkedin.com/in/rafael-pereira-cardoso/" target="_blank">
     <img src="https://custom-icon-badges.demolab.com/badge/LinkedIn-Rafael%20Cardoso-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
   </a>
   <a href="https://rafel057.github.io/portfolio-rafael-cardoso/" target="_blank">
-    <img src="https://img.shields.io/badge/Portf%C3%B3lio-Ver%20Online-6366F1?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfólio" />
+    <img src="https://img.shields.io/badge/Portf%C3%B3lio-rafel057.github.io-18181B?style=for-the-badge&logo=githubpages&logoColor=white" alt="Portfólio" />
   </a>
   <a href="mailto:rafel.p1515@gmail.com">
-    <img src="https://img.shields.io/badge/Gmail-rafel.p1515%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
-  </a>
-  <a href="https://github.com/Rafel057" target="_blank">
-    <img src="https://img.shields.io/badge/GitHub-Rafel057-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
+    <img src="https://img.shields.io/badge/E--mail-rafel.p1515%40gmail.com-334155?style=for-the-badge&logo=gmail&logoColor=white" alt="E-mail" />
   </a>
 </p>
 
 ---
 
-## 🧠 O que eu faço e estou construindo
+## Áreas de atuação e estudo
 
-- 💻 **Desenvolvimento Web:** interfaces modernas, responsivas e interativas com HTML5, CSS3 e JavaScript
-- 🐍 **Python & Automação:** criação de scripts, APIs REST, manipulação de dados e testes automatizados
-- 📊 **Dados & BI:** dashboards interativos, indicadores (KPIs) e relatórios com Excel, Power BI e Qlik
-- 🛠️ **Suporte de TI & Service Desk:** organização de chamados, controle de SLA, diagnóstico e atendimento técnico
-- 🤖 **IA Aplicada:** integração de inteligência artificial em aplicações web para aumentar produtividade
+- **Desenvolvimento Web:** interfaces responsivas e aplicações front-end com HTML5, CSS3 e JavaScript.
+- **Python e Back-end:** APIs REST, persistência com SQLite, automação de rotinas e testes unitários.
+- **Dados e BI:** organização de planilhas, indicadores e painéis com Excel, Power BI e Qlik.
+- **Suporte de TI:** atendimento de chamados, controle de SLA, diagnóstico e rotinas de infraestrutura.
 
 ---
 
-## 🛠️ Tech Stack
+## Tecnologias
 
-### Desenvolvimento & Web
+**Desenvolvimento**
 
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
@@ -47,13 +37,13 @@ Atualmente estou em busca de uma oportunidade de **Estágio em TI** (Desenvolvim
 ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css&logoColor=white)
 ![SQLite](https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white)
 
-### Dados & Business Intelligence
+**Dados e BI**
 
 ![Power BI](https://custom-icon-badges.demolab.com/badge/Power%20BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black)
 ![Qlik](https://img.shields.io/badge/Qlik-009845?style=for-the-badge&logo=qlik&logoColor=white)
-![Microsoft Excel](https://custom-icon-badges.demolab.com/badge/Excel-217346?style=for-the-badge&logo=microsoft-excel&logoColor=white)
+![Excel](https://custom-icon-badges.demolab.com/badge/Excel-217346?style=for-the-badge&logo=microsoft-excel&logoColor=white)
 
-### Ferramentas & Produtividade
+**Ferramentas**
 
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
@@ -61,36 +51,21 @@ Atualmente estou em busca de uma oportunidade de **Estágio em TI** (Desenvolvim
 
 ---
 
-## 🚀 Projetos em Destaque
+## Projetos
 
-| Projeto | Descrição | Stack | Links |
+| Projeto | Descrição | Tecnologias | Links |
 | :--- | :--- | :--- | :--- |
-| **🌐 Portfólio & Link-in-Bio** | Site pessoal interativo com modo escuro/claro, vitrine de projetos e contatos | `HTML5` `CSS3` `JavaScript` | [Código](https://github.com/Rafel057/portfolio-rafael-cardoso) · [Demo ao Vivo](https://rafel057.github.io/portfolio-rafael-cardoso/) |
-| **🤖 Currículo Match IA** | Analisador de aderência entre currículo e vaga com score ATS, gaps e perguntas de entrevista | `JavaScript` `Gemini API` `CSS3` | [Código](https://github.com/Rafel057/curriculo-match-ia) · [Demo ao Vivo](https://rafel057.github.io/curriculo-match-ia/) |
-| **📊 Finanças BI Dashboard** | Painel financeiro com gráficos interativos, importação/exportação CSV e insights inteligentes | `JavaScript` `Chart.js` `Python` | [Código](https://github.com/Rafel057/financas-bi-dashboard) · [Demo ao Vivo](https://rafel057.github.io/financas-bi-dashboard/) |
-| **🛠️ HelpDesk & Agendamentos API** | API REST em Python + SQLite para chamados de TI com SLA, anti-conflito, Swagger e painel web | `Python` `SQLite` `REST API` `JS` | [Código](https://github.com/Rafel057/helpdesk-agendamentos-api) · [Demo ao Vivo](https://rafel057.github.io/helpdesk-agendamentos-api/) |
-| **⚡ PulseTech Landing Page** | Landing page moderna de alta conversão para plataforma SaaS com animações e UI responsiva | `HTML5` `CSS3` `JavaScript` | [Código](https://github.com/Rafel057/pulse-tech-landing) · [Demo ao Vivo](https://rafel057.github.io/pulse-tech-landing/) |
+| **Portfólio Pessoal** | Site pessoal minimalista com lista de projetos, formação e contatos | `HTML5` `CSS3` `JavaScript` | [Código](https://github.com/Rafel057/portfolio-rafael-cardoso) · [Site](https://rafel057.github.io/portfolio-rafael-cardoso/) |
+| **Currículo Match** | Comparador de currículo e descrição de vaga com análise de requisitos e perguntas de entrevista | `JavaScript` `HTML5` `CSS3` | [Código](https://github.com/Rafel057/curriculo-match-ia) · [Site](https://rafel057.github.io/curriculo-match-ia/) |
+| **Finanças BI** | Painel de controle financeiro com gráficos, importação/exportação CSV e script analítico em Python | `JavaScript` `Chart.js` `Python` | [Código](https://github.com/Rafel057/financas-bi-dashboard) · [Site](https://rafel057.github.io/financas-bi-dashboard/) |
+| **HelpDesk API** | API REST em Python e SQLite para chamados de TI, cálculo de SLA, agenda sem conflito e painel web | `Python` `SQLite` `REST API` | [Código](https://github.com/Rafel057/helpdesk-agendamentos-api) · [Site](https://rafel057.github.io/helpdesk-agendamentos-api/) |
+| **PulseTech Landing** | Página institucional responsiva de produto SaaS com tabela de planos e FAQ | `HTML5` `CSS3` `JavaScript` | [Código](https://github.com/Rafel057/pulse-tech-landing) · [Site](https://rafel057.github.io/pulse-tech-landing/) |
 
 ---
 
-## 📊 Estatísticas do GitHub
+## Estatísticas
 
 <p align="left">
-  <img height="170" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Rafel057&theme=tokyonight" alt="Estatísticas do GitHub" />
-  <img height="170" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Rafel057&theme=tokyonight" alt="Linguagens por Repositório" />
+  <img height="170" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Rafel057&theme=github_dark" alt="Estatísticas do GitHub" />
+  <img height="170" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Rafel057&theme=github_dark" alt="Linguagens por Repositório" />
 </p>
-
-<p align="left">
-  <img height="170" src="https://github-readme-streak-stats.herokuapp.com/?user=Rafel057&theme=tokyonight&locale=pt_BR" alt="Sequência de Contribuições" />
-</p>
-
----
-
-## 💡 Filosofia
-
-> _"Tecnologia não é só sobre escrever código — é sobre resolver problemas reais com clareza, organização e impacto."_
-
----
-
-⭐ Se algum projeto chamou sua atenção, considere deixar uma estrela!  
-🤝 Aberto a oportunidades de **estágio em TI**, colaborações e troca de ideias.
