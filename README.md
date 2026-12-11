@@ -60,13 +60,13 @@ Desenvolvo interfaces web, scripts e APIs em Python, painéis de análise de dad
 ### Dados & Business Intelligence
 
 <p align="left">
-  <a href="https://github.com/Rafel057/financas-bi-dashboard" target="_blank">
+  <a href="https://github.com/Rafel057/excel-bi-vendas-estoque" target="_blank">
     <img src="https://custom-icon-badges.demolab.com/badge/Power%20BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black" alt="Power BI" />
   </a>
-  <a href="https://github.com/Rafel057/financas-bi-dashboard" target="_blank">
+  <a href="https://github.com/Rafel057/excel-controle-helpdesk-sla" target="_blank">
     <img src="https://img.shields.io/badge/Qlik-009845?style=for-the-badge&logo=qlik&logoColor=white" alt="Qlik" />
   </a>
-  <a href="https://github.com/Rafel057/financas-bi-dashboard" target="_blank">
+  <a href="https://github.com/Rafel057/excel-bi-vendas-estoque" target="_blank">
     <img src="https://custom-icon-badges.demolab.com/badge/Excel-217346?style=for-the-badge&logo=microsoft-excel&logoColor=white" alt="Excel" />
   </a>
 </p>
@@ -94,6 +94,8 @@ Desenvolvo interfaces web, scripts e APIs em Python, painéis de análise de dad
 | **Portfólio Pessoal** | Site pessoal minimalista com lista de projetos, formação e contatos | `HTML5` `CSS3` `JavaScript` | [Código](https://github.com/Rafel057/portfolio-rafael-cardoso) · [Site](https://rafel057.github.io/portfolio-rafael-cardoso/) |
 | **HelpDesk API** | API REST em Python e SQLite para chamados de TI com cálculo de SLA, agenda sem conflito e painel web | `Python` `SQLite` `REST API` | [Código](https://github.com/Rafel057/helpdesk-agendamentos-api) · [Site](https://rafel057.github.io/helpdesk-agendamentos-api/) |
 | **Finanças BI** | Painel de controle financeiro com gráficos, importação/exportação CSV e script analítico em Python | `JavaScript` `Chart.js` `Python` | [Código](https://github.com/Rafel057/financas-bi-dashboard) · [Site](https://rafel057.github.io/financas-bi-dashboard/) |
+| **Excel + BI: HelpDesk e SLA** | Planilha executiva em Excel/Google Sheets (471 fórmulas, gráficos, SLA) + medidas DAX e script Qlik Sense | `Excel` `Power BI` `Qlik` `Python` | [Repositório e Planilha](https://github.com/Rafel057/excel-controle-helpdesk-sla) |
+| **Excel + BI: Vendas, Margem e Estoque** | Dashboard comercial e Curva ABC em Excel/Google Sheets com fórmulas dinâmicas, modelo estrela, DAX e Qlik | `Excel` `Power BI` `Qlik` `Python` | [Repositório e Planilha](https://github.com/Rafel057/excel-bi-vendas-estoque) |
 | **Currículo Match** | Comparador de currículo e descrição de vaga com análise de requisitos e perguntas de entrevista | `JavaScript` `HTML5` `CSS3` | [Código](https://github.com/Rafel057/curriculo-match-ia) · [Site](https://rafel057.github.io/curriculo-match-ia/) |
 | **Pulse Landing** | Página institucional responsiva para plataforma de monitoramento de servidores | `HTML5` `CSS3` `JavaScript` | [Código](https://github.com/Rafel057/pulse-tech-landing) · [Site](https://rafel057.github.io/pulse-tech-landing/) |
 
@@ -102,6 +104,6 @@ Desenvolvo interfaces web, scripts e APIs em Python, painéis de análise de dad
 ## Estatísticas do GitHub
 
 <p align="left">
-  <img height="170" src="https://github-readme-stats-salesp07.vercel.app/api?username=Rafel057&show_icons=true&theme=github_dark&locale=pt-br&count_private=true" alt="Estatísticas do GitHub" />
-  <img height="170" src="https://github-readme-stats-salesp07.vercel.app/api/top-langs/?username=Rafel057&layout=compact&theme=github_dark&locale=pt-br" alt="Linguagens mais usadas" />
+  <img height="170" src="https://github-readme-stats-salesp07.vercel.app/api?username=Rafel057&show_icons=true&theme=github_dark&locale=pt-br&count_private=true&disable_animations=true" alt="Estatísticas do GitHub" />
+  <img height="170" src="https://github-readme-stats-salesp07.vercel.app/api/top-langs/?username=Rafel057&layout=compact&theme=github_dark&locale=pt-br&disable_animations=true" alt="Linguagens mais usadas" />
 </p>
