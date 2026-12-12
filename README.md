@@ -1,10 +1,10 @@
 # Olá 👋, eu sou o Rafael Cardoso
 
-**Técnico em Informática (ETPC) · Desenvolvimento Web, Python, Dados/BI e Suporte de TI**  
+**Técnico em Informática (ETPC) · Desenvolvimento Web, .NET / C#, Python, Dados/BI e Suporte de TI**  
 🇧🇷 Volta Redonda, RJ
 
 Estudante de Técnico em Informática na **Escola Técnica Pandiá Calógeras (ETPC)**.  
-Desenvolvo interfaces web, scripts e APIs em Python, painéis de análise de dados (Excel, Power BI e Qlik) e soluções voltadas para suporte e rotinas de TI. Atualmente em busca de uma oportunidade de estágio na área de tecnologia.
+Desenvolvo aplicações web (React, TypeScript, HTML/CSS/JS), APIs e sistemas comerciais em C# (.NET) e Python, bancos relacionais (SQL Server e SQLite) e painéis de análise de dados (Excel, Power BI e Qlik). Atualmente em busca de uma oportunidade de estágio na área de tecnologia.
 
 ---
 
@@ -26,8 +26,8 @@ Desenvolvo interfaces web, scripts e APIs em Python, painéis de análise de dad
 
 ## Áreas de atuação e estudo
 
-- **Desenvolvimento Web:** interfaces responsivas e aplicações front-end com HTML5, CSS3 e JavaScript.
-- **Python e Back-end:** APIs REST, persistência com SQLite, automação de rotinas e testes unitários.
+- **Back-end e Sistemas Comerciais:** APIs REST em C# (.NET) e Python, SQL Server (EF Core e Dapper), SQLite, sincronização de dados, integrações fiscais/OFX e testes automatizados.
+- **Desenvolvimento Web:** interfaces responsivas e aplicações front-end com React, TypeScript, HTML5, CSS3 e JavaScript.
 - **Dados e BI:** organização de planilhas, indicadores e painéis com Excel, Power BI e Qlik.
 - **Suporte de TI:** controle de chamados, acompanhamento de SLA, diagnóstico e rotinas operacionais.
 
@@ -40,6 +40,18 @@ Desenvolvo interfaces web, scripts e APIs em Python, painéis de análise de dad
 ### Desenvolvimento & Web
 
 <p align="left">
+  <a href="https://github.com/Rafel057/kardex-hub" target="_blank">
+    <img src="https://img.shields.io/badge/.NET%20%7C%20C%23-512BD4?style=for-the-badge&logo=dotnet&logoColor=white" alt=".NET e C#" />
+  </a>
+  <a href="https://github.com/Rafel057/kardex-hub" target="_blank">
+    <img src="https://img.shields.io/badge/SQL%20Server-CC2927?style=for-the-badge&logo=microsoftsqlserver&logoColor=white" alt="SQL Server" />
+  </a>
+  <a href="https://github.com/Rafel057/kardex-hub" target="_blank">
+    <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React" />
+  </a>
+  <a href="https://github.com/Rafel057/kardex-hub" target="_blank">
+    <img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript" />
+  </a>
   <a href="https://github.com/Rafel057/helpdesk-agendamentos-api" target="_blank">
     <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
   </a>
@@ -91,6 +103,7 @@ Desenvolvo interfaces web, scripts e APIs em Python, painéis de análise de dad
 
 | Projeto | Descrição | Tecnologias | Links |
 | :--- | :--- | :--- | :--- |
+| **KardexHub** | Hub web de retaguarda comercial, motor fiscal (NF-e/NFC-e/NFS-e e IBS/CBS), sincronização offline-first (Outbox), conciliação OFX, boleto/Pix e DRE real | `C#` `.NET 10` `SQL Server` `Dapper` `React` `TypeScript` | [Código](https://github.com/Rafel057/kardex-hub) |
 | **Portfólio Pessoal** | Site pessoal minimalista com lista de projetos, formação e contatos | `HTML5` `CSS3` `JavaScript` | [Código](https://github.com/Rafel057/portfolio-rafael-cardoso) · [Site](https://rafel057.github.io/portfolio-rafael-cardoso/) |
 | **HelpDesk API** | API REST em Python e SQLite para chamados de TI com cálculo de SLA, agenda sem conflito e painel web | `Python` `SQLite` `REST API` | [Código](https://github.com/Rafel057/helpdesk-agendamentos-api) · [Site](https://rafel057.github.io/helpdesk-agendamentos-api/) |
 | **Finanças BI** | Painel de controle financeiro com gráficos, importação/exportação CSV e script analítico em Python | `JavaScript` `Chart.js` `Python` | [Código](https://github.com/Rafel057/financas-bi-dashboard) · [Site](https://rafel057.github.io/financas-bi-dashboard/) |
