@@ -49,8 +49,14 @@ Desenvolvo aplicações web (React, TypeScript, HTML/CSS/JS), APIs e sistemas co
   <a href="https://github.com/Rafel057/kardex-hub" target="_blank">
     <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React" />
   </a>
+  <a href="https://github.com/Rafel057/controle-de-estoque" target="_blank">
+    <img src="https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white" alt="Next.js" />
+  </a>
   <a href="https://github.com/Rafel057/kardex-hub" target="_blank">
     <img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript" />
+  </a>
+  <a href="https://github.com/Rafel057/controle-de-estoque" target="_blank">
+    <img src="https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white" alt="PostgreSQL" />
   </a>
   <a href="https://github.com/Rafel057/helpdesk-agendamentos-api" target="_blank">
     <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
@@ -104,6 +110,7 @@ Desenvolvo aplicações web (React, TypeScript, HTML/CSS/JS), APIs e sistemas co
 | Projeto | Descrição | Tecnologias | Links |
 | :--- | :--- | :--- | :--- |
 | **KardexHub** | Hub web de retaguarda comercial, motor fiscal (NF-e/NFC-e/NFS-e e IBS/CBS), sync offline-first (Outbox), OFX, boleto/Pix e DRE real *(demo online estática; SQL Server e API .NET locais)* | `C#` `.NET 10` `SQL Server` `Dapper` `React` `TypeScript` | [Código](https://github.com/Rafel057/kardex-hub) · [Site (Demo)](https://rafel057.github.io/kardex-hub/) |
+| **Controle de Estoque** | Aplicação full-stack de gestão de inventário com movimentações atômicas, tela de reposição em 1 clique, histórico auditável, exportação CSV e modo demo local | `Next.js` `TypeScript` `Drizzle ORM` `PostgreSQL` | [Código](https://github.com/Rafel057/controle-de-estoque) |
 | **Portfólio Pessoal** | Site pessoal minimalista com lista de projetos, formação e contatos | `HTML5` `CSS3` `JavaScript` | [Código](https://github.com/Rafel057/portfolio-rafael-cardoso) · [Site](https://rafel057.github.io/portfolio-rafael-cardoso/) |
 | **HelpDesk API** | API REST em Python e SQLite para chamados de TI com cálculo de SLA, agenda sem conflito e painel web | `Python` `SQLite` `REST API` | [Código](https://github.com/Rafel057/helpdesk-agendamentos-api) · [Site](https://rafel057.github.io/helpdesk-agendamentos-api/) |
 | **Finanças BI** | Painel de controle financeiro com gráficos, importação/exportação CSV e script analítico em Python | `JavaScript` `Chart.js` `Python` | [Código](https://github.com/Rafel057/financas-bi-dashboard) · [Site](https://rafel057.github.io/financas-bi-dashboard/) |
